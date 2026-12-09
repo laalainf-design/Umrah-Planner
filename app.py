@@ -25,7 +25,7 @@ if not os.getenv("GROQ_API_KEY"):
 # 1. THE AI PART: agents, tasks and crew
 # =====================================================================
 def plan_umrah(trip, on_step):
-    llm = LLM(model="groq/llama-3.3-70b-versatile", api_key=os.getenv("GROQ_API_KEY"))
+    llm = LLM(model="openai/gpt-oss-20b", api_key=os.getenv("GROQ_API_KEY"))
 
     # --- Agents: who does the work ---
     route_agent = Agent(
